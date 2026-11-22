@@ -53,7 +53,10 @@ def _recortar(p):
     out = RECORTES / (p.stem + ".png")
     if out.exists() and out.stat().st_mtime >= p.stat().st_mtime:
         return out
-    im = Image.open(p).convert("RGBA")
+    Image.MAX_IMAGE_PIXELS = None
+    im = Image.open(p)
+    im.thumbnail((2000, 2000))
+    im = im.convert("RGBA")
     fondo = Image.new("RGBA", im.size, (255, 255, 255, 255))
     plano = Image.alpha_composite(fondo, im).convert("RGB")
     dif = ImageChops.difference(plano, Image.new("RGB", im.size, (255, 255, 255))).convert("L")
