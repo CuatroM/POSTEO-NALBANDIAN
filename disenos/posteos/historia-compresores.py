@@ -3,7 +3,7 @@ Productos: SINCRO PRODUCTOS FEMA BASE (datos/productos_fema.csv, export 22/11), 
 Precio = costo BaseLinker + 35 % + envío (10 % del costo, mín. $20.000): todas con envío gratis.
 """
 ID = "historias-compresores"
-CARPETA = ""  # se completa al aprobar
+CARPETA = "2026-11-22-historias-compresores-fema"
 
 RUBRO = "Compresores FEMA"
 ENVIO = "ENVÍO GRATIS POR TRANSPORTE CREDIFIN"
