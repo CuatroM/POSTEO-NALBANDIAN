@@ -1,36 +1,25 @@
-69606775:
-  https://femacba.com.ar '69606775': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=69606775&per_page=50
-  https://femacba.com.ar 'botella termica': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=botella+termica&per_page=50
-  https://www.femacba.com.ar/?s=69606775: 179 links; SKU en la página: False
-  https://www.femacba.com.ar/?s=botella%20termica: 179 links; SKU en la página: False
-  https://www.femacba.com.ar/construccion/hormigoneras-carretillas-baldes: 187 links; SKU en la página: False
-  https://www.femacba.com.ar/compresores/compresores-1: 191 links; SKU en la página: False
-  https://www.femacba.com.ar/compresores: 182 links; SKU en la página: False
-  https://www.femacba.com.ar/motores/motores-a-explosion: 189 links; SKU en la página: False
-  https://www.femacba.com.ar/electrobombas/electrobombas-centrifugas-y-perifericas: 187 links; SKU en la página: False
-  https://www.femacba.com.ar/jardineria/canos-mangueras-de-riego: 191 links; SKU en la página: False
-  https://www.femacba.com.ar/listado-productos.htm: 182 links; SKU en la página: False
-  https://www.femacba.com.ar/jardineria/cortacesped: 187 links; SKU en la página: False
-  https://www.femacba.com.ar/jardineria: 182 links; SKU en la página: False
-  https://www.femacba.com.ar/electrobombas/electrobombas-sumergibles-monofasicas: 189 links; SKU en la página: False
-  https://www.femacba.com.ar/electrobombas: 182 links; SKU en la página: False
-  https://www.femacba.com.ar/hogar: error 404 Client Error: Not Found for url: https://www.femacba.com.ar/hogar
-  https://www.femacba.com.ar/limpieza: 182 links; SKU en la página: False
-  https://www.femacba.com.ar/aire-libre: 182 links; SKU en la página: False
-  https://www.femacba.com.ar/camping: error 404 Client Error: Not Found for url: https://www.femacba.com.ar/camping
-  https://www.femacba.com.ar/camping/reposeras: error 404 Client Error: Not Found for url: https://www.femacba.com.ar/camping/reposeras
-  https://www.femacba.com.ar/hogar-y-camping: error 404 Client Error: Not Found for url: https://www.femacba.com.ar/hogar-y-camping
-  https://www.femacba.com.ar/jardineria/reposeras: 183 links; SKU en la página: False
-  https://www.femacba.com.ar/compresores/compresores-1?pagina=2: 191 links; SKU en la página: False
-  https://www.femacba.com.ar/compresores/compresores-1?pagina=3: 191 links; SKU en la página: False
-  https://www.femacba.com.ar/compresores/compresores-1?pagina=4: 191 links; SKU en la página: False
-  https://www.femacba.com.ar/compresores/compresores-1?pagina=5: 191 links; SKU en la página: False
-  https://www.femacba.com.ar/compresores/compresores-1?p=2: 191 links; SKU en la página: False
-  https://www.femacba.com.ar/compresores/compresores-1?p=3: 191 links; SKU en la página: False
-  https://www.femacba.com.ar/compresores/compresores-1?p=4: 191 links; SKU en la página: False
-  https://www.femacba.com.ar/compresores/compresores-1?p=5: 191 links; SKU en la página: False
+69370208-V-SIL-ST:
   Drive: 2828 archivos en la carpeta de fotos
-  Drive: no hay foto para 69606775
-  Drive: nombres parecidos: 69606789.png, 69606790 (2).png, 69606790 (4).png, 69606790.jpg, 69606790.png, 69606792 (3).png, 69606792(2).png, 69606792.jpg, 69606797.png, 69606799 (5).jpg, 69606799.png
-  NO ENCONTRADO
-Sin foto: 69606775
+  Drive: candidatos ['69370208-10.jpg', '69370208-5.jpg', '69370208-5_02.jpg', '69370208-V-SIL-MA.jpeg', '69370208.jpg', '69370208_02.jpg', '69370208_03.jpg', '69370208_03.png']
+  Drive: 69370208-10.jpg
+  OK 69370208-10.jpg (drive) -> 69370208-V-SIL-ST.jpg [456 KB]
+69370211:
+  Drive: candidatos ['69370211.jpg']
+  Drive: 69370211.jpg
+  OK 69370211.jpg (drive) -> 69370211.jpg [238 KB]
+69370213:
+  Drive: candidatos ['69370213.jpg']
+  Drive: 69370213.jpg
+  OK 69370213.jpg (drive) -> 69370213.jpg [427 KB]
+69370216:
+  Drive: candidatos ['69370216.jpg', '69370216_02.jpg', '69370216_03.jpg']
+  Drive: 69370216.jpg
+  OK 69370216.jpg (drive) -> 69370216.jpg [358 KB]
+69370221:
+  Drive: candidatos ['69370221.jpg']
+  Drive: 69370221.jpg
+  OK 69370221.jpg (drive) -> 69370221.jpg [26004 KB]
+69370225:
+  Drive: candidatos ['69370225.jpg']
+  Drive: 69370225.jpg
+  OK 69370225.jpg (drive) -> 69370225.jpg [421 KB]
