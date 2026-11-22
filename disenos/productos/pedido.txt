@@ -1,7 +1,2 @@
-# Un SKU por línea. Opcional: "SKU | drive" (Drive de FEMA, y si no está, la web), "SKU | link de femacba" o "SKU | texto".
-69370208-V-SIL-ST | drive
-69370211 | drive
-69370213 | drive
-69370216 | drive
-69370221 | drive
-69370225 | drive
+# Un SKU por línea. Opcional: "SKU | drive", "SKU | link de femacba" o "SKU | texto".
+69370208-V-SIL-ST | compresor silencioso vertical amarillo
