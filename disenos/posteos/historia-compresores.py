@@ -35,7 +35,7 @@ def producto(g, sku, nombre, detalle):
         print(f"  ATENCIÓN {sku}: sin stock en la base")
     if not g.foto(sku):
         print(f"  ATENCIÓN {sku}: sin foto")
-    d = {"sku": sku, "nombre": nombre, "detalle": detalle, "envio": ENVIO}
+    d = {"sku": sku, "nombre": nombre, "detalle": detalle, "envio": ENVIO, "mostrar_sku": True}
     if costo:
         d["costo"] = costo
     else:

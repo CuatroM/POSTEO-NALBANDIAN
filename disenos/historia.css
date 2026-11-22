@@ -103,3 +103,4 @@ h1 em { font-style: normal; color: var(--naranja); }
 /* Apertura con foto de producto destacada */
 .foto-hero { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; margin-top: 30px; }
 .foto-hero img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.producto .sku { font-weight: 700; font-size: 26px; letter-spacing: 2px; color: var(--negro); margin-top: 10px; }

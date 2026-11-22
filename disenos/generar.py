@@ -106,6 +106,7 @@ def tarjeta(p):
     return (f'<div class="producto"><div class="foto">{f"<img src={chr(34)}{img}{chr(34)}>" if img else "<div class=pendiente>FOTO<br>PENDIENTE</div>"}</div>'
             f'<div class="datos"><div class="nombre">{p["nombre"]}</div>'
             + (f'<div class="detalle">{p["detalle"]}</div>' if p.get("detalle") else "")
+            + (f'<div class="sku">SKU {e(p["sku"].split("#")[0])}</div>' if p.get("mostrar_sku") else "")
             + (f'<div class="precio">{pesos(precio)}</div>' if precio else '<div class="precio pend">PRECIO A CONFIRMAR</div>')
             + f'<div class="envio">{p.get("envio", "ENVÍO GRATIS")}</div></div></div>')
 
