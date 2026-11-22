@@ -1,25 +1,10 @@
 69370208-V-SIL-ST:
-  Drive: 2828 archivos en la carpeta de fotos
-  Drive: candidatos ['69370208-10.jpg', '69370208-5.jpg', '69370208-5_02.jpg', '69370208-V-SIL-MA.jpeg', '69370208.jpg', '69370208_02.jpg', '69370208_03.jpg', '69370208_03.png']
-  Drive: 69370208-10.jpg
-  OK 69370208-10.jpg (drive) -> 69370208-V-SIL-ST.jpg [456 KB]
-69370211:
-  Drive: candidatos ['69370211.jpg']
-  Drive: 69370211.jpg
-  OK 69370211.jpg (drive) -> 69370211.jpg [238 KB]
-69370213:
-  Drive: candidatos ['69370213.jpg']
-  Drive: 69370213.jpg
-  OK 69370213.jpg (drive) -> 69370213.jpg [427 KB]
-69370216:
-  Drive: candidatos ['69370216.jpg', '69370216_02.jpg', '69370216_03.jpg']
-  Drive: 69370216.jpg
-  OK 69370216.jpg (drive) -> 69370216.jpg [358 KB]
-69370221:
-  Drive: candidatos ['69370221.jpg']
-  Drive: 69370221.jpg
-  OK 69370221.jpg (drive) -> 69370221.jpg [26004 KB]
-69370225:
-  Drive: candidatos ['69370225.jpg']
-  Drive: 69370225.jpg
-  OK 69370225.jpg (drive) -> 69370225.jpg [421 KB]
+  https://femacba.com.ar '69370208-V-SIL-ST': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=69370208-V-SIL-ST&per_page=50
+  https://femacba.com.ar 'compresor silencioso vertical amarillo': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=compresor+silencioso+vertical+amarillo&per_page=50
+  https://www.femacba.com.ar/?s=69370208-V-SIL-ST: 179 links; SKU en la página: False
+  https://www.femacba.com.ar/?s=compresor%20silencioso%20vertical%20amarillo: 179 links; SKU en la página: False
+  https://www.femacba.com.ar/construccion/hormigoneras-carretillas-baldes: 187 links; SKU en la página: False
+  https://www.femacba.com.ar/compresores/compresores-1: 191 links; SKU en la página: False
+  encontrado en https://www.femacba.com.ar/compresores/compresores-1?page=4
+  imagen con el SKU en el nombre -> https://www.femacba.com.ar/mods/html/fil/Model/Product/20598/69370208-v-sil-st-1.jpg
+  OK 69370208-V-SIL-ST (femacba (listado)) -> 69370208-V-SIL-ST.jpg [216 KB]
