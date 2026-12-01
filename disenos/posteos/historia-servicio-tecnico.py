@@ -7,8 +7,6 @@ CARPETA = ""  # se completa al aprobar
 EQUIPOS = [  # (sku de la foto, nombre — solo de referencia, no se muestra)
     ("69510211#FEMA", "Pisón canguro"),
     ("69380358#FEMA", "Generador"),
-    ("69510048#FEMA", "Hormigonera 120 L"),
-    ("06011B60H0-000#FEMA", "Taladro percutor"),  # foto pendiente
 ]
 
 ESTILO = """<style>
@@ -20,7 +18,7 @@ ESTILO = """<style>
 .tit-serv { font-family: "Titular"; font-weight: 900; font-size: 92px; line-height: .95; letter-spacing: -3px; margin-top: 30px; }
 .tit-serv em { font-style: normal; color: var(--naranja); }
 .sub-serv { font-weight: 600; font-size: 38px; line-height: 1.25; color: var(--gris-texto); margin-top: 22px; }
-.equipos { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 20px 30px; margin-top: 30px; }
+.equipos { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr; gap: 30px; margin-top: 30px; }
 .equipo { min-height: 0; display: flex; flex-direction: column; }
 .equipo .f { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 6px; }
 .equipo .f img { max-width: 100%; max-height: 100%; object-fit: contain; }
