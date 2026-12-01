@@ -1,2 +1,2 @@
 # Un SKU por línea. Opcional: "SKU | drive", "SKU | link de femacba" o "SKU | texto".
-69370208-V-SIL-ST | compresor silencioso vertical amarillo
+69370029 | drive
