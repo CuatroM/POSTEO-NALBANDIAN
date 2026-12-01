@@ -3,7 +3,7 @@ Productos: SINCRO PRODUCTOS FEMA BASE (datos/productos_fema.csv), solo con stock
 Precio = costo BaseLinker + 35 % + envío (10 % del costo, mín. $20.000): todas con envío gratis.
 """
 ID = "historias-camping"
-CARPETA = ""  # se completa al aprobar
+CARPETA = "2026-12-01-historias-camping-fema"
 
 RUBRO = "Camping FEMA"
 ENVIO = "ENVÍO GRATIS POR TRANSPORTE CREDIFIN"
