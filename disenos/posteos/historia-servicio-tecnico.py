@@ -2,7 +2,7 @@
 Fotos reales de FEMA: pisón canguro, generador y hormigonera (máquina eléctrica).
 """
 ID = "historia-servicio-tecnico"
-CARPETA = ""  # se completa al aprobar
+CARPETA = "2026-12-01-historia-servicio-tecnico"
 
 EQUIPOS = [  # (sku de la foto, nombre — solo de referencia, no se muestra)
     ("69510211#FEMA", "Pisón canguro"),
