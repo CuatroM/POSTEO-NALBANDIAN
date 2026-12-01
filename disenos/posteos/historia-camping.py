@@ -1,4 +1,4 @@
-"""Historias — Conservadoras y camping FEMA: apertura, una placa por producto y cierre.
+"""Historias — Llega diciembre: conservadoras, asado y camping FEMA: apertura, una placa por producto y cierre.
 Productos: SINCRO PRODUCTOS FEMA BASE (datos/productos_fema.csv), solo con stock y con foto.
 Precio = costo BaseLinker + 35 % + envío (10 % del costo, mín. $20.000): todas con envío gratis.
 """
@@ -18,6 +18,8 @@ PLACAS = [
      "Reposera Cauchito FEMA", "Plegable, fácil de transportar"),
     ("69365408#FEMA", "Reposera<br><em>Emperador</em>", "Comodidad para la playa y el camping.",
      "Reposera Emperador FEMA", "Plegable, fácil de transportar"),
+    ("69606792#FEMA", "Kit asador<br><em>con estuche</em>", "El asado va con vos a donde vayas.",
+     "Kit asador FEMA con estuche", "Tenedor 33&nbsp;cm, cuchillo 33&nbsp;cm y pinza 35&nbsp;cm"),
     ("69380320#FEMA", "Generador<br><em>inverter 800&nbsp;W</em>", "Energía silenciosa para el camping.",
      "Generador inverter FEMA 800&nbsp;W", "220 V, liviano y portátil"),
     ("69380590#FEMA", "Estación de<br><em>energía 1000&nbsp;W</em>", "Cargá todo, sin ruido ni combustible.",
@@ -44,19 +46,20 @@ def producto(g, sku, nombre, detalle):
 
 def placas(g):
     apertura = g.marco(
-        '<div class="etiqueta">TEMPORADA DE VERANO</div>'
-        '<h1>Todo listo<br>para el<br><em>camping</em></h1>'
-        '<div class="bajada">Conservadoras, reposeras y energía<br>para disfrutar al aire libre.</div>'
-        + g.iconos([("conservadora", "Conservadoras"), ("reposera", "Reposeras"), ("energia", "Energía")]),
-        pie="Equipate para tu próxima escapada.", rubro=RUBRO)
+        '<div class="etiqueta">LLEGA DICIEMBRE</div>'
+        '<h1 style="font-size:124px">Llega<br><em>diciembre</em></h1>'
+        '<div class="bajada">Con el calor, las ganas de salir<br>y disfrutar de tus <b>bebidas frías</b>,<br>'
+        'el <b>asado</b> y el <b>camping</b> que te espera.</div>'
+        + g.iconos([("conservadora", "Bebidas frías"), ("asado", "Asado"), ("reposera", "Camping")]),
+        pie="Equipate para disfrutar el verano.", rubro=RUBRO)
 
     productos = [g.marco(f'<div class="categoria">{titulo}</div><div class="sub-cat">{sub}</div>'
                          + g.productos([producto(g, sku, nombre, detalle)]), rubro=RUBRO)
                  for sku, titulo, sub, nombre, detalle in PLACAS]
 
     cierre = g.marco(
-        '<h1 style="font-size:124px">Tu próxima<br><em>escapada</em><br>empieza acá</h1>'
-        '<div class="bajada">Frío, descanso y energía<br>donde vayas. <b>Vos solo disfrutá.</b></div>'
+        '<h1 style="font-size:116px">El verano<br>se disfruta<br><em>afuera</em></h1>'
+        '<div class="bajada">Bebidas frías, el asado listo<br>y tu lugar al sol. <b>Vos solo disfrutá.</b></div>'
         f'<div class="contacto"><div class="titulo-c">{g.svg("whatsapp")}Consultanos por WhatsApp</div>'
         '<div class="numeros"><b>3515478486</b><b>3541618395</b></div></div>',
         pie="6 meses de garantía, servicio técnico<br>y envíos a todo el país.", rubro=RUBRO)
