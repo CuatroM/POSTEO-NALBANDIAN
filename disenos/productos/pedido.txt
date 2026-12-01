@@ -1,4 +1,6 @@
 # Un SKU por línea. Opcional: "SKU | drive", "SKU | link de femacba" o "SKU | texto".
-06011B60H0-000 | taladro percutor gsb 550
-69607627 | taladro martillo ducati
-69510120 | drive
+69377036 | drive
+69366641 | drive
+69382306 | drive
+69366610 | drive
+69350205 | drive
