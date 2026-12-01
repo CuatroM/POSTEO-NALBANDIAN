@@ -1,1 +1,1 @@
-22/11/2026 11:25 (Argentina) - export de SINCRO PRODUCTOS FEMA BASE (sync-baselinker, BaseLinker - Exportar inventario)
+01/12/2026 12:55 (Argentina) - export de SINCRO PRODUCTOS FEMA BASE (sync-baselinker, BaseLinker - Exportar inventario)

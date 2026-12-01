@@ -195,7 +195,8 @@ def generar(modulo):
     for i, pagina in enumerate(pieza.placas(sys.modules[__name__]), 1):
         (salida / f"placa-{i}.html").write_text(pagina, encoding="utf-8")
     jpgs = render(salida)
-    destino = getattr(pieza, "CARPETA", "")
+    import os
+    destino = "" if os.environ.get("SIN_COPIAR") else getattr(pieza, "CARPETA", "")
     if destino:
         d = RAIZ / "posts" / destino
         d.mkdir(parents=True, exist_ok=True)
