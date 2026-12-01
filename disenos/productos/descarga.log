@@ -1,10 +1,5 @@
-69370208-V-SIL-ST:
-  https://femacba.com.ar '69370208-V-SIL-ST': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=69370208-V-SIL-ST&per_page=50
-  https://femacba.com.ar 'compresor silencioso vertical amarillo': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=compresor+silencioso+vertical+amarillo&per_page=50
-  https://www.femacba.com.ar/?s=69370208-V-SIL-ST: 179 links; SKU en la página: False
-  https://www.femacba.com.ar/?s=compresor%20silencioso%20vertical%20amarillo: 179 links; SKU en la página: False
-  https://www.femacba.com.ar/construccion/hormigoneras-carretillas-baldes: 187 links; SKU en la página: False
-  https://www.femacba.com.ar/compresores/compresores-1: 191 links; SKU en la página: False
-  encontrado en https://www.femacba.com.ar/compresores/compresores-1?page=4
-  imagen con el SKU en el nombre -> https://www.femacba.com.ar/mods/html/fil/Model/Product/20598/69370208-v-sil-st-1.jpg
-  OK 69370208-V-SIL-ST (femacba (listado)) -> 69370208-V-SIL-ST.jpg [216 KB]
+69370029:
+  Drive: 2828 archivos en la carpeta de fotos
+  Drive: candidatos ['69370029.jpg']
+  Drive: 69370029.jpg
+  OK 69370029.jpg (drive) -> 69370029.jpg [6682 KB]
