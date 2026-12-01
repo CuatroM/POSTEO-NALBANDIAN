@@ -94,6 +94,7 @@ ICONOS = {
     "reposera": '<path d="M22 22l22 46h40" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round"/><path d="M30 38l30 30" fill="none" stroke="#FF6B00" stroke-width="10" stroke-linecap="round"/><path d="M44 68l-14 22M76 68l10 22M60 68l-8 22" stroke="#111" stroke-width="6" stroke-linecap="round"/>',
     "energia": '<rect x="18" y="22" width="64" height="64" rx="10" fill="#111"/><rect x="34" y="12" width="32" height="12" rx="4" fill="#111"/><path d="M54 30L38 58h12l-4 20 18-30H52l4-18Z" fill="#FF6B00"/>',
     "asado": '<path d="M10 44h80a40 40 0 0 1-80 0Z" fill="#111"/><path d="M18 44h64" stroke="#FF6B00" stroke-width="6"/><path d="M34 84l-8 12M66 84l8 12" stroke="#111" stroke-width="6" stroke-linecap="round"/><path d="M36 34q-6-10 2-18M50 34q-6-10 2-18M64 34q-6-10 2-18" fill="none" stroke="#FF6B00" stroke-width="5" stroke-linecap="round"/>',
+    "llave": '<circle cx="50" cy="50" r="46" fill="#FF6B00"/><path d="M62 22a16 16 0 0 0-18 21L24 63a6 6 0 0 0 8 8l20-20a16 16 0 0 0 21-18l-9 9-8-2-2-8Z" fill="#fff"/>',
     "whatsapp": '<path d="M50 6a43 43 0 0 0-37 65L6 94l24-6A43 43 0 1 0 50 6Z" fill="#FF6B00"/><path d="M36 30c-3 0-7 4-7 10 0 12 16 30 32 30 6 0 10-4 10-7l-1-4-10-5-5 5c-6-2-12-8-14-14l5-5-5-10Z" fill="#fff"/>',
 }
 
