@@ -1,5 +1,31 @@
-69370029:
+69510211:
   Drive: 2828 archivos en la carpeta de fotos
-  Drive: candidatos ['69370029.jpg']
-  Drive: 69370029.jpg
-  OK 69370029.jpg (drive) -> 69370029.jpg [6682 KB]
+  Drive: candidatos ['69510211.jpg']
+  Drive: 69510211.jpg
+  OK 69510211.jpg (drive) -> 69510211.jpg [721 KB]
+69510207:
+  Drive: candidatos ['69510207.jpg', '69510207_02.jpg', '69510207_03.jpg']
+  Drive: 69510207.jpg
+  OK 69510207.jpg (drive) -> 69510207.jpg [1280 KB]
+69380358:
+  Drive: no hay foto para 69380358
+  Drive: nombres parecidos: 69380320.jpg, 69380320_02.jpg, 69380320_03.jpg, 69380332.jpg, 69380332_02.jpg, 69380332_03.jpg, 69380342.jpg, 69380342_1.jpg, 69380342_2.jpg, 69380362_01.jpg, 69380362_01.png, 69380362_02.jpg, 69380362_02.png, 69380362_03.jpg, 69380362_03.png
+  https://femacba.com.ar '69380358': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=69380358&per_page=50
+  https://www.femacba.com.ar/?s=69380358: 174 links; SKU en la página: False
+  imagen con el SKU en el nombre -> https://www.femacba.com.ar/mods/html/fil/Model/Product/21282/69380358-1.jpg
+  OK 69380358 (femacba (listado)) -> 69380358.jpg [227 KB]
+69380340:
+  Drive: no hay foto para 69380340
+  Drive: nombres parecidos: 69380320.jpg, 69380320_02.jpg, 69380320_03.jpg, 69380332.jpg, 69380332_02.jpg, 69380332_03.jpg, 69380342.jpg, 69380342_1.jpg, 69380342_2.jpg, 69380362_01.jpg, 69380362_01.png, 69380362_02.jpg, 69380362_02.png, 69380362_03.jpg, 69380362_03.png
+  https://femacba.com.ar '69380340': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=69380340&per_page=50
+  https://www.femacba.com.ar/?s=69380340: 174 links; SKU en la página: False
+  imagen con el SKU en el nombre -> https://www.femacba.com.ar/mods/html/fil/Model/Product/20296/69380340-4gf-3-1.jpg
+  OK 69380340 (femacba (listado)) -> 69380340.jpg [78 KB]
+69510065:
+  Drive: candidatos ['69510065.jpg']
+  Drive: 69510065.jpg
+  OK 69510065.jpg (drive) -> 69510065.jpg [410 KB]
+69510058:
+  Drive: candidatos ['69510058.jpg']
+  Drive: 69510058.jpg
+  OK 69510058.jpg (drive) -> 69510058.jpg [88 KB]
