@@ -1,8 +1,8 @@
 06011B60H0-000:
-  Drive: 2828 archivos en la carpeta de fotos
-  Drive: no hay foto para 06011B60H0-000
   https://femacba.com.ar '06011B60H0-000': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=06011B60H0-000&per_page=50
+  https://femacba.com.ar 'taladro percutor gsb 550': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=taladro+percutor+gsb+550&per_page=50
   https://www.femacba.com.ar/?s=06011B60H0-000: 174 links; SKU en la página: False
+  https://www.femacba.com.ar/?s=taladro%20percutor%20gsb%20550: 174 links; SKU en la página: False
   https://www.femacba.com.ar/construccion/hormigoneras-carretillas-baldes: 187 links; SKU en la página: False
   https://www.femacba.com.ar/compresores/compresores-1: 191 links; SKU en la página: False
   https://www.femacba.com.ar/compresores: 182 links; SKU en la página: False
@@ -29,12 +29,14 @@
   https://www.femacba.com.ar/compresores/compresores-1?p=3: 191 links; SKU en la página: False
   https://www.femacba.com.ar/compresores/compresores-1?p=4: 191 links; SKU en la página: False
   https://www.femacba.com.ar/compresores/compresores-1?p=5: 191 links; SKU en la página: False
+  Drive: 2828 archivos en la carpeta de fotos
   Drive: no hay foto para 06011B60H0-000
   NO ENCONTRADO
 69607627:
-  Drive: no hay foto para 69607627
   https://femacba.com.ar '69607627': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=69607627&per_page=50
+  https://femacba.com.ar 'taladro martillo ducati': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=taladro+martillo+ducati&per_page=50
   https://www.femacba.com.ar/?s=69607627: 174 links; SKU en la página: False
+  https://www.femacba.com.ar/?s=taladro%20martillo%20ducati: 174 links; SKU en la página: False
   https://www.femacba.com.ar/construccion/hormigoneras-carretillas-baldes: 187 links; SKU en la página: False
   https://www.femacba.com.ar/compresores/compresores-1: 191 links; SKU en la página: False
   https://www.femacba.com.ar/compresores: 182 links; SKU en la página: False
@@ -63,8 +65,8 @@
   https://www.femacba.com.ar/compresores/compresores-1?p=5: 191 links; SKU en la página: False
   Drive: no hay foto para 69607627
   NO ENCONTRADO
-69510048:
-  Drive: candidatos ['69510048.jpg']
-  Drive: 69510048.jpg
-  OK 69510048.jpg (drive) -> 69510048.jpg [77 KB]
+69510120:
+  Drive: candidatos ['69510120.jpg']
+  Drive: 69510120.jpg
+  OK 69510120.jpg (drive) -> 69510120.jpg [378 KB]
 Sin foto: 06011B60H0-000, 69607627
