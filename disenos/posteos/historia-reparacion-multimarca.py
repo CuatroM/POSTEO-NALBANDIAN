@@ -7,7 +7,7 @@ CARPETA = ""  # se completa al aprobar
 COLLAGE = [  # (sku de la foto, rubro — solo referencia)
     ("69510211#FEMA", "construcción: pisón"),
     ("69380358#FEMA", "a nafta: generador"),
-    ("69377036#FEMA", "eléctrica: hidrolavadora Ducati"),
+    ("69372106#FEMA", "jardinería: desmalezadora Stiga SB 520 D"),
     ("69366641#FEMA", "a nafta: motosierra"),
     ("69382306#FEMA", "jardinería: cortacésped Ariens"),
     ("69510065#FEMA", "construcción / eléctrica: hormigonera"),
