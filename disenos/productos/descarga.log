@@ -1,25 +1,9 @@
-69377036:
+69372106:
   Drive: 2828 archivos en la carpeta de fotos
-  Drive: candidatos ['69377036-1.jpg', '69377036.jpg', '69377036_02.jpg', '69377036_03.jpg', '69377036_04.jpg']
-  Drive: 69377036.jpg
-  OK 69377036.jpg (drive) -> 69377036.jpg [61 KB]
-69366641:
-  Drive: candidatos ['69366641-.jpg', '69366641.jpg']
-  Drive: 69366641-.jpg
-  OK 69366641-.jpg (drive) -> 69366641.jpg [25 KB]
-69382306:
-  Drive: no hay foto para 69382306
-  Drive: nombres parecidos: 69382302.jpg, 69382310.jpg, 69382318.jpg, 69382320.jpg, 69382324.jpg, 69382330.jpg, 69382330_02.jpg, 69382330_03.jpg, 69382336.jpg, 69382344.jpg, 69382356.jpg, 69382357.jpg, 69382372.png, 69382372_1.png, 69382372_10.png
-  https://femacba.com.ar '69382306': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=69382306&per_page=50
-  https://www.femacba.com.ar/?s=69382306: 174 links; SKU en la página: False
-  listado: imgs cerca=['mods/html/fil/Model/Product/21682/thumb_03_ikon-52-59506-1.jpg.webp', 'mods/html/fil/Model/Product/21682/thumb_03_ikon-523975-2.jpg.webp'] links cerca=['https://www.femacba.com.ar/jardineria/tractores/cortacesped-giro-z-ariens-ikon-52-23hp-kawasaki-726cc52.html', 'https://www.femacba.com.ar/jardineria/tractores/cortacesped-giro-z-ariens-ikon-52-23hp-kawasaki-726cc52.html', 'https://www.femacba.com.ar/jardineria/tractores/cortacesped-giro-z-ariens-ikon-52-23hp-kawasaki-726cc52.html', 'https://www.femacba.com.ar/jardineria/tractores/cortacesped-giro-z-ariens-ikon-42-216hp-kawasaki-726cc42.html']
-  producto https://www.femacba.com.ar/jardineria/tractores/cortacesped-giro-z-ariens-ikon-52-23hp-kawasaki-726cc52.html -> https://www.femacba.com.ar/mods/html/fil/Model/Product/21682/ikon-52-59506-1.jpg.webp
-  OK https://www.femacba.com.ar/jardineria/tractores/cortacesped-giro-z-ariens-ikon-52-23hp-kawasaki-726cc52.html (femacba (html)) -> 69382306.webp [88 KB]
-69366610:
-  Drive: candidatos ['69366610.jpg']
-  Drive: 69366610.jpg
-  OK 69366610.jpg (drive) -> 69366610.jpg [67 KB]
-69350205:
-  Drive: candidatos ['69350205.jpg']
-  Drive: 69350205.jpg
-  OK 69350205.jpg (drive) -> 69350205.jpg [51 KB]
+  Drive: candidatos ['69372106.jpg']
+  Drive: 69372106.jpg
+  OK 69372106.jpg (drive) -> 69372106.jpg [376 KB]
+69372075:
+  Drive: candidatos ['69372075.jpg', '69372075_02.jpg']
+  Drive: 69372075.jpg
+  OK 69372075.jpg (drive) -> 69372075.jpg [176 KB]
