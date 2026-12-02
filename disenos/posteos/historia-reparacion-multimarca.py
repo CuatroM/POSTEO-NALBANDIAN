@@ -16,10 +16,10 @@ COLLAGE = [  # (sku de la foto, rubro — solo referencia)
 ESTILO = """<style>
 .cuerpo.rep { top: 330px; bottom: 330px; }
 .ic-rep svg { width: 96px; height: 96px; }
-.tit-rep { font-family: "Titular"; font-weight: 900; font-size: 96px; line-height: .95; letter-spacing: -3px; margin-top: 26px; }
+.tit-rep { font-family: "Titular"; font-weight: 900; font-size: 128px; line-height: .92; letter-spacing: -5px; margin-top: 26px; }
 .tit-rep em { font-style: normal; color: var(--naranja); }
-.multi { align-self: flex-start; background: var(--negro); color: #fff; font-family: "Titular"; font-weight: 900;
-  font-size: 40px; letter-spacing: 4px; padding: 14px 26px; margin-top: 26px; }
+.multi { align-self: flex-start; background: var(--negro); color: #fff; font-family: "Texto"; font-weight: 700;
+  font-size: 30px; letter-spacing: 1px; padding: 10px 20px; margin-top: 24px; }
 .collage { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 14px 24px; margin-top: 30px; }
 .collage div { min-height: 0; display: flex; align-items: center; justify-content: center; }
 .collage img { max-width: 100%; max-height: 100%; object-fit: contain; }
@@ -36,8 +36,8 @@ def placas(g):
     fotos = "".join(f'<div><img src="{g.foto(sku)}"></div>' if g.foto(sku) else "<div></div>" for sku, _ in COLLAGE)
     cuerpo = (ESTILO
               + f'<div class="ic-rep">{g.svg("llave")}</div>'
-              + '<div class="tit-rep">Reparación de<br><em>máquinas de<br>construcción</em></div>'
-              + '<div class="multi">SERVICIO TÉCNICO MULTIMARCA</div>'
+              + '<div class="tit-rep">Servicio técnico<br><em>multimarca</em></div>'
+              + '<div class="multi">Reparación de máquinas de construcción y jardinería</div>'
               + f'<div class="collage">{fotos}</div>'
               + '<div class="rubros">Eléctricas<b>·</b>A nafta<b>·</b>Jardinería<b>·</b>Construcción</div>'
               + f'<div class="cont-rep">{g.svg("whatsapp")}<span>Consultanos por WhatsApp<br>'
