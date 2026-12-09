@@ -2,7 +2,7 @@
 Collage con fotos reales de FEMA: eléctricas, a nafta, jardinería y construcción.
 """
 ID = "historia-maquinas-construccion"
-CARPETA = ""  # se completa al aprobar
+CARPETA = "2026-12-09-historia-maquinas-construccion"
 
 COLLAGE = [  # máquinas de construcción (fotos reales FEMA)
     ("69510211#FEMA", "pisón canguro"),
