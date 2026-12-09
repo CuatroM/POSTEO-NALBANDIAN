@@ -161,11 +161,12 @@ def graffiti(semilla=1):
     return "".join(g)
 
 
-def marco(cuerpo, pie="", fondo="", rubro="Robots FEMA", semilla=1):
+def marco(cuerpo, pie="", fondo="", rubro="Robots FEMA", semilla=1, tamano="1080x1920", clase=""):
     pie_html = f'<div class="pie-h"><i></i><span>{pie}</span></div>' if pie else ""
-    return f'''<!doctype html><html><head><meta charset="utf-8"><meta name="tamano" content="1080x1920">
-<link rel="stylesheet" href="../../historia.css"></head>
-<body><div class="historia {fondo}">
+    return f'''<!doctype html><html><head><meta charset="utf-8"><meta name="tamano" content="{tamano}">
+<link rel="stylesheet" href="../../historia.css">
+<style>html, body, .historia {{ width: {tamano.split("x")[0]}px; height: {tamano.split("x")[1]}px; }}</style></head>
+<body><div class="historia {fondo} {clase}">
 <div class="marca-h"><div class="nombre">ALEXIS <b>NALBANDIAN</b></div><div class="rubro">{e(rubro)}</div></div>
 <div class="cuerpo{"" if pie else " sin-pie"}">{cuerpo}</div>
 {pie_html}
@@ -181,13 +182,17 @@ def render(carpeta):
             nav = pw.chromium.launch()
         except Exception:  # noqa: BLE001
             nav = pw.chromium.launch(executable_path="/usr/bin/google-chrome")
-        pag = nav.new_page(viewport={"width": 1080, "height": 1920})
+        import re as _re
         for f in sorted(carpeta.glob("placa-*.html"), key=lambda x: int(x.stem.split("-")[1])):
+            m = _re.search(r'name="tamano" content="(\d+)x(\d+)"', f.read_text(encoding="utf-8"))
+            w, h = (int(m.group(1)), int(m.group(2))) if m else (1080, 1920)
+            pag = nav.new_page(viewport={"width": w, "height": h})
             pag.goto(f.as_uri())
             pag.evaluate("document.fonts.ready")
             pag.wait_for_timeout(200)
             out = carpeta / f"{int(f.stem.split('-')[1]):02d}.jpg"
             pag.screenshot(path=str(out), type="jpeg", quality=92)
+            pag.close()
             salidas.append(out)
         nav.close()
     return salidas
