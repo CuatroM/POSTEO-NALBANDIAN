@@ -36,17 +36,17 @@ ESTILO = """<style>
 .v45 .cont b { font-size: 38px; }
 
 /* 1:1: texto a la izquierda, collage a la derecha */
-.c11 .cuerpo { flex-direction: row; gap: 34px; top: 130px; bottom: 150px; }
-.c11 .izq { flex: 0 0 52%; display: flex; flex-direction: column; }
+.c11 .cuerpo { flex-direction: row; gap: 26px; top: 130px; bottom: 150px; }
+.c11 .izq { flex: 0 0 63%; display: flex; flex-direction: column; }
 .c11 .der { flex: 1; display: flex; flex-direction: column; min-height: 0; }
-.c11 .collage { grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, 1fr); gap: 10px 16px; }
-.c11 .ic svg { width: 66px; height: 66px; }
-.c11 .tit { font-size: 58px; margin-top: 14px; letter-spacing: -2px; }
-.c11 .multi { font-size: 24px; padding: 8px 14px; margin-top: 16px; }
-.c11 .rubros { font-size: 26px; text-align: left; margin-top: 18px; line-height: 1.35; }
-.c11 .cont { margin-top: auto; padding-top: 12px; font-size: 24px; }
-.c11 .cont svg { width: 44px; height: 44px; }
-.c11 .cont b { font-size: 32px; }
+.c11 .collage { grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, 1fr); gap: 8px 10px; }
+.c11 .ic svg { width: 72px; height: 72px; }
+.c11 .tit { font-size: 76px; margin-top: 14px; letter-spacing: -2px; }
+.c11 .multi { font-size: 30px; padding: 9px 16px; margin-top: 18px; }
+.c11 .rubros { font-size: 32px; text-align: left; margin-top: 18px; line-height: 1.35; }
+.c11 .cont { margin-top: auto; padding-top: 12px; font-size: 30px; }
+.c11 .cont svg { width: 52px; height: 52px; }
+.c11 .cont b { font-size: 42px; }
 </style>"""
 
 TIT = '<div class="tit">Reparamos tus<br><em>máquinas de<br>construcción</em></div>'
