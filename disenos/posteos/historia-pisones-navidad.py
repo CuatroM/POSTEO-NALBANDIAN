@@ -2,7 +2,7 @@
 Productos: SINCRO PRODUCTOS FEMA BASE (export 13/12). Precio = costo + 35 % + envío (10 %, mín. $20.000), redondeado a $500.
 """
 ID = "historias-pisones-navidad"
-CARPETA = ""  # se completa al aprobar
+CARPETA = "2026-12-14-historias-pisones-navidad"
 
 RUBRO = "Pisones FEMA"
 ENVIO = "ENVÍO GRATIS POR TRANSPORTE CREDIFIN"
