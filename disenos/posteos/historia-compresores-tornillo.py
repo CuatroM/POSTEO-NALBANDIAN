@@ -3,7 +3,7 @@ Productos: SINCRO PRODUCTOS FEMA BASE (export 19/12) + ficha técnica del catál
 Precio = costo + 35 % + envío (10 %, mín. $20.000), redondeado a $500.
 """
 ID = "historias-compresores-tornillo"
-CARPETA = ""  # se completa al aprobar
+CARPETA = "2026-12-21-historias-compresores-tornillo"
 
 RUBRO = "Compresores Duca"
 ENVIO = "ENVÍO GRATIS POR TRANSPORTE CREDIFIN"

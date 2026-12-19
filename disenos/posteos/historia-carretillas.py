@@ -3,7 +3,7 @@ Productos: SINCRO PRODUCTOS FEMA BASE (export 19/12) + ficha técnica del catál
 Precio = costo + 35 % + envío (10 %, mín. $20.000), redondeado a $500.
 """
 ID = "historias-carretillas"
-CARPETA = ""  # se completa al aprobar
+CARPETA = "2026-12-23-historias-carretillas"
 
 RUBRO = "Carretillas FEMA"
 ENVIO = "ENVÍO GRATIS POR TRANSPORTE CREDIFIN"
