@@ -1,5 +1,58 @@
-69510215:
+9950048:
   Drive: 2828 archivos en la carpeta de fotos
-  Drive: candidatos ['69510215.jpg']
-  Drive: 69510215.jpg
-  OK 69510215.jpg (drive) -> 69510215.jpg [383 KB]
+  Drive: no hay foto para 9950048
+  https://femacba.com.ar '9950048': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=9950048&per_page=50
+  https://www.femacba.com.ar/?s=9950048: 176 links; SKU en la página: True
+  imagen con el SKU en el nombre -> https://www.femacba.com.ar/mods/html/fil/Model/Product/24718/9950048-99500508026-1.jpg
+  OK 9950048 (femacba (listado)) -> 9950048.jpg [70 KB]
+9950050:
+  Drive: no hay foto para 9950050
+  https://femacba.com.ar '9950050': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=9950050&per_page=50
+  https://www.femacba.com.ar/?s=9950050: 176 links; SKU en la página: True
+  imagen con el SKU en el nombre -> https://www.femacba.com.ar/mods/html/fil/Model/Product/24718/9950048-99500508026-1.jpg
+  OK 9950050 (femacba (listado)) -> 9950050.jpg [70 KB]
+9950052:
+  Drive: no hay foto para 9950052
+  https://femacba.com.ar '9950052': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=9950052&per_page=50
+  https://www.femacba.com.ar/?s=9950052: 176 links; SKU en la página: True
+  listado: imgs cerca=['mods/html/fil/Model/Product/24719/thumb_03_wd_9950054-1.jpg.webp'] links cerca=['https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-acero-gris-lona-azul-3-laterales.html', 'https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-acero-gris-lona-azul-3-laterales.html', 'https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-acero-gris-lona-azul-3-laterales.html', 'https://www.femacba.com.ar/movimiento-de-carga/plataformas-hidraulicas/guinche-pluma-para-camioneta-con-base-900kg.html']
+  producto https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-acero-gris-lona-azul-3-laterales.html -> https://www.femacba.com.ar/mods/html/fil/Model/Product/24719/9950054-1.jpg.webp
+  OK https://www.femacba.com.ar/jardineria/reposeras/gazebo-fema-3x3-acero-gris-lona-azul-3-laterales.html (femacba (html)) -> 9950052.webp [98 KB]
+9950054:
+  Drive: no hay foto para 9950054
+  https://femacba.com.ar '9950054': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=9950054&per_page=50
+  https://www.femacba.com.ar/?s=9950054: 176 links; SKU en la página: True
+  imagen con el SKU en el nombre -> https://www.femacba.com.ar/mods/html/fil/Model/Product/24719/9950054-1.jpg
+  OK 9950054 (femacba (listado)) -> 9950054.jpg [76 KB]
+9950056:
+  Drive: no hay foto para 9950056
+  https://femacba.com.ar '9950056': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=9950056&per_page=50
+  https://www.femacba.com.ar/?s=9950056: 176 links; SKU en la página: False
+  https://www.femacba.com.ar/construccion/hormigoneras-carretillas-baldes: 187 links; SKU en la página: False
+  https://www.femacba.com.ar/compresores/compresores-1: 191 links; SKU en la página: False
+  https://www.femacba.com.ar/compresores: 182 links; SKU en la página: False
+  https://www.femacba.com.ar/motores/motores-a-explosion: 189 links; SKU en la página: False
+  https://www.femacba.com.ar/electrobombas/electrobombas-centrifugas-y-perifericas: 187 links; SKU en la página: False
+  https://www.femacba.com.ar/jardineria/canos-mangueras-de-riego: 191 links; SKU en la página: False
+  https://www.femacba.com.ar/listado-productos.htm: 182 links; SKU en la página: False
+  https://www.femacba.com.ar/jardineria/cortacesped: 187 links; SKU en la página: False
+  https://www.femacba.com.ar/jardineria: 182 links; SKU en la página: False
+  encontrado en https://www.femacba.com.ar/jardineria?page=5
+  imagen con el SKU en el nombre -> https://www.femacba.com.ar/mods/html/fil/Model/Product/24721/9950056-1.jpg
+  OK 9950056 (femacba (listado)) -> 9950056.jpg [126 KB]
+9950058:
+  Drive: no hay foto para 9950058
+  https://femacba.com.ar '9950058': error 410 Client Error: Gone for url: https://femacba.com.ar/wp-json/wc/store/v1/products?search=9950058&per_page=50
+  https://www.femacba.com.ar/?s=9950058: 176 links; SKU en la página: False
+  https://www.femacba.com.ar/construccion/hormigoneras-carretillas-baldes: 187 links; SKU en la página: False
+  https://www.femacba.com.ar/compresores/compresores-1: 191 links; SKU en la página: False
+  https://www.femacba.com.ar/compresores: 182 links; SKU en la página: False
+  https://www.femacba.com.ar/motores/motores-a-explosion: 189 links; SKU en la página: False
+  https://www.femacba.com.ar/electrobombas/electrobombas-centrifugas-y-perifericas: 187 links; SKU en la página: False
+  https://www.femacba.com.ar/jardineria/canos-mangueras-de-riego: 191 links; SKU en la página: False
+  https://www.femacba.com.ar/listado-productos.htm: 182 links; SKU en la página: False
+  https://www.femacba.com.ar/jardineria/cortacesped: 187 links; SKU en la página: False
+  https://www.femacba.com.ar/jardineria: 182 links; SKU en la página: False
+  encontrado en https://www.femacba.com.ar/jardineria?page=5
+  imagen con el SKU en el nombre -> https://www.femacba.com.ar/mods/html/fil/Model/Product/24722/9950058-1.jpg
+  OK 9950058 (femacba (listado)) -> 9950058.jpg [84 KB]
