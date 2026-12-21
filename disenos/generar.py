@@ -72,6 +72,8 @@ def _recortar(p):
         m = 8
         caja = (max(caja[0] - m, 0), max(caja[1] - m, 0), min(caja[2] + m, im.width), min(caja[3] + m, im.height))
         plano = plano.crop(caja)
+    # fondos casi blancos (grisáceos de foto web) -> blanco puro
+    plano = plano.point(lambda v: 255 if v >= 232 else v)
     plano.save(out)
     return out
 
