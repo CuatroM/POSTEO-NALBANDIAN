@@ -2,7 +2,7 @@
 Productos: SINCRO PRODUCTOS FEMA BASE (export 19/12). Precio = costo + 35 % + envío (10 %, mín. $20.000), redondeado a $500.
 """
 ID = "historias-hidrolavadoras"
-CARPETA = "2026-12-21-historias-hidrolavadoras"
+CARPETA = "2026-12-23-historias-hidrolavadoras-sin-recuadro"
 
 RUBRO = "Hidrolavadoras FEMA"
 ENVIO = "ENVÍO GRATIS POR TRANSPORTE CREDIFIN"
