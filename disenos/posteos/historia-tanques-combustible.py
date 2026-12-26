@@ -2,7 +2,7 @@
 Productos: SINCRO PRODUCTOS FEMA BASE (export 26/12). Precio = costo + 35 % + envío (10 %, mín. $20.000), redondeado a $500.
 """
 ID = "historias-tanques-combustible"
-CARPETA = ""  # se completa al aprobar
+CARPETA = "2026-12-26-historias-tanques-combustible"
 
 RUBRO = "Combustible FEMA"
 ENVIO = "ENVÍO GRATIS POR TRANSPORTE CREDIFIN"
