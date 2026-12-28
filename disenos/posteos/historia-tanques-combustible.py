@@ -52,7 +52,7 @@ def placas(g):
 
     cierre = g.marco(
         '<h1 style="font-size:116px">Cargá<br>combustible<br><em>sin viajar</em></h1>'
-        '<div class="bajada"><b>Efectivo o transferencia,</b><br>o hasta 3 cuotas con Mercado Pago.<br>'
+        '<div class="bajada"><b>Efectivo o transferencia,</b><br>o hasta 6 cuotas con Mercado Pago.<br>'
         'Llega en 3 a 6 días según la zona.</div>'
         f'<div class="contacto"><div class="titulo-c">{g.svg("whatsapp")}Consultanos por WhatsApp</div>'
         '<div class="numeros"><b>3515478486</b><b>3541618395</b></div></div>',

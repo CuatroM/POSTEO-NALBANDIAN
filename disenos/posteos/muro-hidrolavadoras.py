@@ -49,7 +49,7 @@ def placas(g):
                   f'<div class="pr">{g.pesos(g.precio_envio_gratis(b["costo"]))}</div></div>')
     cuerpo = (ESTILO
               + '<div class="tit-m">Hidrolavadoras<br><em>FEMA</em></div>'
-              + '<div class="sub-m"><b>ENVÍO GRATIS CREDIFIN</b><span>Hasta 3 cuotas con Mercado Pago</span></div>'
+              + '<div class="sub-m"><b>ENVÍO GRATIS CREDIFIN</b><span>Hasta 6 cuotas con Mercado Pago</span></div>'
               + f'<div class="grilla">{items}</div>'
               + f'<div class="cont-m">{g.svg("whatsapp")}<span>Consultanos por WhatsApp<br>'
               + '<b>3515478486 · 3541618395</b></span></div>')

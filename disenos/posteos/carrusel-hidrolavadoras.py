@@ -71,7 +71,7 @@ def placas(g):
         + '<ul class="lista">'
         + '<li><i></i><span>Envío gratis por Correo Credifin<small>Llega en 3 a 6 días según la zona</small></span></li>'
         + '<li><i></i><span>Vía Cargo: + $25.000<small>Entrega en sucursal</small></span></li>'
-        + '<li><i></i><span>Efectivo o transferencia<small>o hasta 3 cuotas con Mercado Pago</small></span></li>'
+        + '<li><i></i><span>Efectivo o transferencia<small>o hasta 6 cuotas con Mercado Pago</small></span></li>'
         + '</ul>'
         + f'<div class="cont"><div class="c1">{g.svg("whatsapp")}Consultanos por WhatsApp</div>'
         + '<div class="c2">3515478486<br>3541618395</div></div>',
