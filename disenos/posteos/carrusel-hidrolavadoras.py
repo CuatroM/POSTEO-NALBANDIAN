@@ -2,7 +2,7 @@
 Precio = costo BaseLinker + 50 % + envío (10 %, mín. $20.000), redondeado a $500. Base: export 26/12.
 """
 ID = "carrusel-hidrolavadoras"
-CARPETA = ""  # se completa al aprobar (carpeta sin "historia" = posteo de muro)
+CARPETA = "2026-12-28-carrusel-hidrolavadoras"
 
 PRODUCTOS = [  # (sku, título, bajada, ficha)
     ("69377112#FEMA", "Hidrolavadora<br><em>118 bar</em>", "Compacta y liviana para la casa.",
