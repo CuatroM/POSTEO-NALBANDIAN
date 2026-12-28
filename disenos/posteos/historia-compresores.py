@@ -1,6 +1,6 @@
 """Historias — Domingo para equiparte: compresores FEMA (apertura, una placa por producto y cierre).
 Productos: SINCRO PRODUCTOS FEMA BASE (datos/productos_fema.csv, export 22/11), solo con stock y con foto.
-Precio = costo BaseLinker + 35 % + envío (10 % del costo, mín. $20.000): todas con envío gratis.
+Precio = costo BaseLinker + 50 % + envío (10 % del costo, mín. $20.000): todas con envío gratis.
 """
 ID = "historias-compresores"
 CARPETA = "2026-11-22-historias-compresores-fema"

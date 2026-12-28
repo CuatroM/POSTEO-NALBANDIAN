@@ -1,5 +1,5 @@
 """Historias — Tanques de combustible FEMA con kit surtidor (apertura, una placa por tanque y cierre).
-Productos: SINCRO PRODUCTOS FEMA BASE (export 26/12). Precio = costo + 35 % + envío (10 %, mín. $20.000), redondeado a $500.
+Productos: SINCRO PRODUCTOS FEMA BASE (export 26/12). Precio = costo + 50 % + envío (10 %, mín. $20.000), redondeado a $500.
 """
 ID = "historias-tanques-combustible"
 CARPETA = "2026-12-26-historias-tanques-combustible"

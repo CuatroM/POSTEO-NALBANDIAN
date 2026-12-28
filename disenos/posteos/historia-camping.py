@@ -1,6 +1,6 @@
 """Historias — Llega diciembre: conservadoras, asado y camping FEMA: apertura, una placa por producto y cierre.
 Productos: SINCRO PRODUCTOS FEMA BASE (datos/productos_fema.csv), solo con stock y con foto.
-Precio = costo BaseLinker + 35 % + envío (10 % del costo, mín. $20.000): todas con envío gratis.
+Precio = costo BaseLinker + 50 % + envío (10 % del costo, mín. $20.000): todas con envío gratis.
 """
 ID = "historias-camping"
 CARPETA = "2026-12-01-historias-camping-fema"

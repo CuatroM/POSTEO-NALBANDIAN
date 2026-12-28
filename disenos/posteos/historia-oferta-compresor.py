@@ -1,5 +1,5 @@
 """Historia — Super oferta de diciembre: compresor 69370029 (una sola placa).
-Precio = costo BaseLinker + 35 % + envío (10 % del costo, mín. $20.000), redondeado hacia arriba a $500.
+Precio = costo BaseLinker + 50 % + envío (10 % del costo, mín. $20.000), redondeado hacia arriba a $500.
 """
 ID = "historia-oferta-compresor"
 CARPETA = ""  # se completa al aprobar

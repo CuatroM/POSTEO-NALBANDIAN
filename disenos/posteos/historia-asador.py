@@ -1,6 +1,6 @@
 """Historias — Asador y parrilla FEMA: solo placas de producto (una por producto).
 Productos: SINCRO PRODUCTOS FEMA BASE (datos/productos_fema.csv), solo con stock y con foto.
-Precio = costo BaseLinker + 35 % + envío (10 % del costo, mín. $20.000): todas con envío gratis.
+Precio = costo BaseLinker + 50 % + envío (10 % del costo, mín. $20.000): todas con envío gratis.
 """
 ID = "historias-asador"
 CARPETA = ""  # se completa al aprobar

@@ -1,5 +1,5 @@
 """Placas cuadradas 1080x1080 — Gazebos FEMA: título, foto, precio y envío gratis por Credifin.
-Precio = costo + 35 % + envío (10 %, mín. $20.000), redondeado a $500. Base: export 19/12.
+Precio = costo + 50 % + envío (10 %, mín. $20.000), redondeado a $500. Base: export 19/12.
 """
 ID = "cuadrado-gazebos"
 CARPETA = ""

@@ -1,5 +1,5 @@
 """Historias — Hidrolavadoras FEMA con stock (apertura, una placa por modelo y cierre).
-Productos: SINCRO PRODUCTOS FEMA BASE (export 19/12). Precio = costo + 35 % + envío (10 %, mín. $20.000), redondeado a $500.
+Productos: SINCRO PRODUCTOS FEMA BASE (export 19/12). Precio = costo + 50 % + envío (10 %, mín. $20.000), redondeado a $500.
 """
 ID = "historias-hidrolavadoras"
 CARPETA = "2026-12-23-historias-hidrolavadoras-sin-recuadro"

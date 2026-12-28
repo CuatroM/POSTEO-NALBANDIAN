@@ -1,6 +1,6 @@
 """Historias — Carretillas y carros FEMA con stock (apertura, una placa por producto y cierre).
 Productos: SINCRO PRODUCTOS FEMA BASE (export 19/12) + ficha técnica del catálogo FEMA.
-Precio = costo + 35 % + envío (10 %, mín. $20.000), redondeado a $500.
+Precio = costo + 50 % + envío (10 %, mín. $20.000), redondeado a $500.
 """
 ID = "historias-carretillas"
 CARPETA = "2026-12-23-historias-carretillas"

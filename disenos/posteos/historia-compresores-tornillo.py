@@ -1,6 +1,6 @@
 """Historias — Compresores a tornillo Duca (apertura, una placa por modelo y cierre).
 Productos: SINCRO PRODUCTOS FEMA BASE (export 19/12) + ficha técnica del catálogo FEMA.
-Precio = costo + 35 % + envío (10 %, mín. $20.000), redondeado a $500.
+Precio = costo + 50 % + envío (10 %, mín. $20.000), redondeado a $500.
 """
 ID = "historias-compresores-tornillo"
 CARPETA = "2026-12-21-historias-compresores-tornillo"

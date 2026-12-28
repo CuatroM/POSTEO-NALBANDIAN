@@ -1,5 +1,5 @@
 """Historias — Navidad: pisones FEMA con stock (apertura, una placa por pisón y cierre).
-Productos: SINCRO PRODUCTOS FEMA BASE (export 13/12). Precio = costo + 35 % + envío (10 %, mín. $20.000), redondeado a $500.
+Productos: SINCRO PRODUCTOS FEMA BASE (export 13/12). Precio = costo + 50 % + envío (10 %, mín. $20.000), redondeado a $500.
 """
 ID = "historias-pisones-navidad"
 CARPETA = "2026-12-14-historias-pisones-navidad"

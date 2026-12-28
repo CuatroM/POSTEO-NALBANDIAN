@@ -1,6 +1,6 @@
 """Historias — Verano: gazebos FEMA 3x3 (apertura, una placa por modelo y cierre).
 Productos: SINCRO PRODUCTOS FEMA BASE (export 19/12) + ficha técnica del catálogo FEMA (Gazebos.pdf).
-Precio = costo + 35 % + envío (10 %, mín. $20.000), redondeado a $500.
+Precio = costo + 50 % + envío (10 %, mín. $20.000), redondeado a $500.
 """
 ID = "historias-gazebos-verano"
 CARPETA = "2026-12-19-historias-gazebos-verano"

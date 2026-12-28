@@ -6,7 +6,7 @@ Uso: python3 disenos/generar.py disenos/posteos/historia-robots.py
      -> si el archivo define CARPETA, copia los JPG a posts/<CARPETA>/ listos para publicar.
 
 Regla de precio (todas las piezas con envío gratis, salvo que se cambie):
-  precio = costo BaseLinker + 35 % + envío, con envío = 10 % del costo (mínimo $20.000),
+  precio = costo BaseLinker + 50 % + envío, con envío = 10 % del costo (mínimo $20.000),
   redondeado hacia arriba al múltiplo de $500.
 """
 import csv
@@ -33,7 +33,7 @@ def redondear(precio, paso=500):
     return int(math.ceil(precio / paso) * paso)
 
 
-def precio_envio_gratis(costo, margen=0.35, envio_pct=0.10, envio_min=20000):
+def precio_envio_gratis(costo, margen=0.50, envio_pct=0.10, envio_min=20000):
     costo = float(costo)
     return redondear(costo * (1 + margen) + max(costo * envio_pct, envio_min))
 
