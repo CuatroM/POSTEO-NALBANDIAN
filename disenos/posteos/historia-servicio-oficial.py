@@ -2,7 +2,7 @@
 Textos del usuario; fotos reales de productos FEMA (Drive / web).
 """
 ID = "historias-servicio-oficial"
-CARPETA = ""  # se completa al aprobar
+CARPETA = "2026-12-29-historia-servicio-oficial"
 
 DIRECCION = "Av. Amadeo Sabattini 1985, local 2<br>Córdoba"
 
