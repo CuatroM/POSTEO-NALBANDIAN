@@ -1,6 +1,3 @@
 # Un SKU por línea. Opcional: "SKU | drive", "SKU | link de femacba" o "SKU | texto".
-69382600 | drive
-69382024 | drive
-69360578 | drive
-800240 | drive
-69378850 | drive
+69360058 | drive
+69360040 | drive
