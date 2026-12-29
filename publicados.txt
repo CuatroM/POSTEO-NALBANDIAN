@@ -84,3 +84,10 @@
 2026-12-28-historias-tanques-combustible-precio-nuevo
 2026-12-28-carrusel-hidrolavadoras
 2026-12-29-carrusel-servicio-oficial
+2026-12-29-historia-servicio-oficial/01.jpg
+2026-12-29-historia-servicio-oficial/02.jpg
+2026-12-29-historia-servicio-oficial/03.jpg
+2026-12-29-historia-servicio-oficial/04.jpg
+2026-12-29-historia-servicio-oficial/05.jpg
+2026-12-29-historia-servicio-oficial/06.jpg
+2026-12-29-historia-servicio-oficial
