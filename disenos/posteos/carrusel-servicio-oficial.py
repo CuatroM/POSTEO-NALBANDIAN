@@ -2,9 +2,9 @@
 Textos del usuario; fotos reales de productos FEMA (Drive / web).
 """
 ID = "carrusel-servicio-oficial"
-CARPETA = ""  # se completa al aprobar (sin "historia" = muro)
+CARPETA = "2026-12-29-carrusel-servicio-oficial"
 
-DIRECCION = "(dirección del taller) - (ciudad)"  # completar
+DIRECCION = "Av. Amadeo Sabattini 1985, local 2<br>Córdoba"
 
 PORTADA = ["69510211#FEMA", "69370211#FEMA", "69510058#FEMA", "69380358#FEMA", "69382024#FEMA", "69360058#FEMA"]
 CONSTRUCCION = ["69510211#FEMA", "69380358#FEMA", "69510058#FEMA", "69510412#FEMA"]
