@@ -1,8 +1,8 @@
 """Placa de saludo — ¡Feliz 2027! (historia 9:16 y feed 4:5). Sin productos: el texto manda."""
 ID = "historias-feliz-2027"
-CARPETA = ""  # se completa al aprobar
+CARPETA = "2026-12-31-historia-feliz-2027"
 
-WEB = "(web)"  # completar con la web oficial
+WEB = ""  # web oficial: pendiente; vacía no se muestra
 
 BRINDIS = '''<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g stroke="#111" stroke-width="7">
@@ -46,9 +46,9 @@ def placas(g):
                   + '<div class="cierre">Que el próximo año venga<br>con muchos proyectos<br><em>para construir.</em></div>')
         html = g.marco(cuerpo, pie="Servicio técnico oficial FEMA y GAMMA", rubro="FEMA · GAMMA",
                        tamano=tamano, clase=clase).replace('<div class="cuerpo', '<div class="cuerpo fiesta', 1)
-        return html.replace("</div></body>", f'<div class="web">{WEB}</div></div></body>', 1)
+        return html.replace("</div></body>", f'<div class="web">{WEB}</div></div></body>', 1) if WEB else html
     hist = pieza("1080x1920", "", [(700, 60, 90, "#FF6B00"), (820, 200, 50, "#111"), (620, 260, 40, "#FF6B00"),
                                    (760, 720, 70, "#FF6B00"), (880, 860, 36, "#111")])
     feed = pieza("1080x1350", "anuncio", [(720, 30, 70, "#FF6B00"), (840, 140, 40, "#111"), (640, 170, 30, "#FF6B00"),
                                           (800, 470, 56, "#FF6B00"), (900, 580, 30, "#111")])
-    return [hist, feed]
+    return [hist] if CARPETA.endswith("historia-feliz-2027") else [hist, feed]
